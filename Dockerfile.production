@@ -1,0 +1,9 @@
+FROM python:3.11-slim
+
+WORKDIR /app
+
+# Install only what's needed
+RUN pip install aiohttp==3.9.1 tqdm==4.66.1
+
+COPY app/ .
+CMD ["python", "mass_validator.py"]

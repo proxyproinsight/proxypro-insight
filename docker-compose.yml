@@ -1,0 +1,15 @@
+services:
+  proxypro-insight:
+    build: .
+    container_name: proxypro-insight
+    volumes:
+      - ./app:/app
+      - ./data:/app/data
+      - ./logs:/app/logs
+    working_dir: /app
+    command: bash scripts/run_forever.sh
+    environment:
+      - PYTHONUNBUFFERED=1
+    dns:
+      - 8.8.8.8
+    restart: unless-stopped

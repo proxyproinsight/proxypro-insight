@@ -1,0 +1,11 @@
+2025-09-17 14:57:50,873 - WARNING - GeoIP databases not found; skipping enrichment
+2025-09-17 14:57:50,874 - INFO - Starting validation of 2 proxies (timeout=3s, concurrent=500)
+2025-09-17 14:57:50,874 - ERROR - Validation failed: name 'time' is not defined
+2025-09-17 15:01:34,269 - WARNING - GeoIP databases not found; skipping enrichment
+2025-09-17 15:01:34,269 - INFO - Starting validation of 2 proxies (timeout=2.5s, concurrent=600)
+2025-09-17 15:01:36,781 - ERROR - Database error: table proxies has no column named country
+2025-09-17 15:01:36,789 - INFO - Completed in 2.5s (0.8 proxies/s)
+2025-09-17 15:16:43,302 - WARNING - GeoIP databases not found; skipping enrichment
+2025-09-17 15:16:43,302 - INFO - Starting validation of 2 proxies (timeout=2s, concurrent=800)
+2025-09-17 15:16:46,468 - ERROR - Database error: table proxies has no column named test_url
+2025-09-17 15:16:46,469 - ERROR - Validation failed: division by zero
